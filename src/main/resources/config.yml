@@ -1,0 +1,24 @@
+# Only these players can run /diamondrod (names are not case sensitive).
+allowed-players:
+  - xnervuv
+
+# Diamonds given per catch (random between min and max, inclusive).
+min-amount: 1
+max-amount: 1
+
+# Instant lure: fish bite almost immediately after casting.
+instant-lure: true
+# Delay in ticks (20 ticks = 1 second). Allowed range is 1 to 20.
+bite-delay-ticks: 3
+
+# If true the rod never breaks.
+unbreakable: true
+
+# Rod name, in MiniMessage format.
+rod-name: "<aqua><bold>Diamond Rod"
+
+# Rod lore lines, in MiniMessage format.
+rod-lore:
+  - "<gray>Everything you catch"
+  - "<gray>turns into <aqua>diamonds<gray>."
+  - "<gray>Instant lure."

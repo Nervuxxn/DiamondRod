@@ -1,0 +1,14 @@
+name: DiamondRod
+version: '${project.version}'
+main: com.example.diamondrod.DiamondRodPlugin
+api-version: '26.3'
+description: A special fishing rod that only catches diamonds, with instant bites.
+commands:
+  diamondrod:
+    description: Give the Diamond Rod or reload the config (restricted).
+    usage: /<command> <give [player] | reload>
+    aliases: [drod]
+permissions:
+  diamondrod.use:
+    description: Allows a player to use the Diamond Rod
+    default: true
